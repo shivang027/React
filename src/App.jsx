@@ -1,4 +1,10 @@
+import Clockheading from "./Heading";
+import Clockslogan from "./Clockslogan";
+import Currenttime from "./Currenttime";
+
 function App() {
+
+  let foodItems =["Dal", "Green Vegetable", "Milk","Salad"]
   return (
     <>
       <center className="todo-container ">
@@ -44,6 +50,16 @@ function App() {
         </div>
       </div>
       </center>
+
+      <Clockheading></Clockheading>
+      <Clockslogan></Clockslogan>
+      <Currenttime></Currenttime>
+      <ul className="list-group">
+      {foodItems.map((items) =>(
+      <li key={items} className="list-group-item">{items}</li>
+      )
+      )}
+    </ul>
     </>
   );
 }
